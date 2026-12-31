@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+.env
+high_score.json
+.DS_Store
